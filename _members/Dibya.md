@@ -8,7 +8,8 @@ email: dmohanta@buffalo.edu
 #github:
 #scholar: IJF_KHkAAAAJ
 img: assets/img/members/Dibya.jpg
-category: Postdoc
+category: Alumni
+position: Research Scientist, Virginia Tech
 cv: false
 address: >
     Department of Chemistry<br />
